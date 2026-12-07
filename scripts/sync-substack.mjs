@@ -21,7 +21,7 @@ const CONFIG = {
     {
       name: 'Google Apps Script Proxy',
       // Replace with your deployed Google Apps Script Web App URL (ends in /exec)
-      url: 'https://script.google.com/macros/s/AKfycbxkfGlZ5FuwwQq3ESOEgjbECvvEp5kcfEEur_2bkONskw2w4MipujBIvi-3tXhfXhIu/exec',
+      url: 'https://script.google.com/macros/s/AKfycbwbfd02jxgZjUAXAQbaUkvuhGJFIhIYp97nkdTV3toy2Nf88K_R7Nwy6ALb1L6fSMlu/exec',
     },
   ],
 
